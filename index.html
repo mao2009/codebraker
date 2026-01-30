@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コードブレーカー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>コードブレーカー</h1>
+        <div class="main-content">
+            <div class="game-section">
+                <div class="game-board">
+                    <div class="grid-container">
+                        <!-- 空のセル -->
+                        <div class="empty"></div>
+                        <!-- 列ヒント -->
+                        <div class="col-hint" id="col-0-hint">H:- B:-</div>
+                        <div class="col-hint" id="col-1-hint">H:- B:-</div>
+                        <div class="col-hint" id="col-2-hint">H:- B:-</div>
+
+                        <!-- 行1 -->
+                        <div class="row-hint" id="row-0-hint">H:- B:-</div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="0" data-col="0" min="1" max="9">
+                            <span class="star" data-row="0" data-col="0">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="0" data-col="1" min="1" max="9">
+                            <span class="star" data-row="0" data-col="1">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="0" data-col="2" min="1" max="9">
+                            <span class="star" data-row="0" data-col="2">★</span>
+                        </div>
+
+                        <!-- 行2 -->
+                        <div class="row-hint" id="row-1-hint">H:- B:-</div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="1" data-col="0" min="1" max="9">
+                            <span class="star" data-row="1" data-col="0">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="1" data-col="1" min="1" max="9">
+                            <span class="star" data-row="1" data-col="1">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="1" data-col="2" min="1" max="9">
+                            <span class="star" data-row="1" data-col="2">★</span>
+                        </div>
+
+                        <!-- 行3 -->
+                        <div class="row-hint" id="row-2-hint">H:- B:-</div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="2" data-col="0" min="1" max="9">
+                            <span class="star" data-row="2" data-col="0">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="2" data-col="1" min="1" max="9">
+                            <span class="star" data-row="2" data-col="1">★</span>
+                        </div>
+                        <div class="cell-container">
+                            <input type="number" class="cell" data-row="2" data-col="2" min="1" max="9">
+                            <span class="star" data-row="2" data-col="2">★</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="submit-btn">確定</button>
+                    <button id="new-game-btn">新しいゲーム</button>
+                </div>
+                <div id="message"></div>
+            </div>
+            <div class="history-section">
+                <h3>履歴</h3>
+                <div id="history-list"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
